@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beauty Glow - Premium Skincare & Cosmetics</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>Beauty Glow</h2>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#products">Products</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button id="dark-mode-toggle" class="dark-mode-btn">🌙</button>
+                <button class="cart-btn">🛒 <span class="cart-count">0</span></button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="home" class="hero">
+        <div class="hero-content">
+            <h1>Discover Your Natural Beauty</h1>
+            <p>Premium skincare and cosmetics for radiant, healthy-looking skin</p>
+            <button class="cta-button">Shop Now</button>
+        </div>
+    </header>
+
+    <!-- Products Section -->
+    <main>
+        <section id="products" class="products-section">
+            <h2>Featured Products</h2>
+            <div class="products-grid">
+                <div class="product-item" data-product-id="1">
+                    <img src="https://via.placeholder.com/300x300?text=Moisturizer" alt="Hydrating Moisturizer">
+                    <h3>Hydrating Moisturizer</h3>
+                    <p class="product-price">$45.00</p>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+                <div class="product-item" data-product-id="2">
+                    <img src="https://via.placeholder.com/300x300?text=Serum" alt="Anti-Aging Serum">
+                    <h3>Anti-Aging Serum</h3>
+                    <p class="product-price">$68.00</p>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+                <div class="product-item" data-product-id="3">
+                    <img src="https://via.placeholder.com/300x300?text=Cleanser" alt="Gentle Cleanser">
+                    <h3>Gentle Cleanser</h3>
+                    <p class="product-price">$32.00</p>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about-section">
+            <h2>About Beauty Glow</h2>
+            <p>We believe in the power of natural ingredients combined with scientific innovation to create products that truly transform your skin.</p>
+            <div class="features">
+                <div class="feature">
+                    <h3>Natural Ingredients</h3>
+                    <p>100% natural, cruelty-free ingredients sourced from sustainable farms.</p>
+                </div>
+                <div class="feature">
+                    <h3>Dermatologist Tested</h3>
+                    <p>All products are tested and approved by dermatologists.</p>
+                </div>
+                <div class="feature">
+                    <h3>Eco-Friendly Packaging</h3>
+                    <p>Our packaging is recyclable and made from sustainable materials.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section">
+            <h2>Get in Touch</h2>
+            <form id="contact-form" class="contact-form">
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+                </div>
+                <button type="submit" class="submit-btn">Send Message</button>
+            </form>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2023 Beauty Glow. All rights reserved.</p>
+            <div class="social-links">
+                <a href="#">Instagram</a>
+                <a href="#">Facebook</a>
+                <a href="#">Twitter</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
